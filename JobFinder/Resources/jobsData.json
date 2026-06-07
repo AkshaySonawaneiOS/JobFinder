@@ -1,0 +1,505 @@
+
+[
+  {
+    "id": "job_001",
+    "title": "Senior iOS Developer",
+    "companyName": "Apple",
+    "location": "Cupertino, CA (Hybrid)",
+    "salaryRange": "$140,000 - $175,000",
+    "description": "We are seeking a Senior iOS Engineer proficient in Swift and SwiftUI to lead the development of our flagship consumer application. You will architect robust systems, optimize app performance, and mentor junior developers.",
+    "companyInfo": "Apple is a global leader in consumer electronics, mobile applications, and software ecosystems.",
+    "companyLogo": "https://logos.hunter.io/apple.com"
+  },
+  {
+    "id": "job_002",
+    "title": "Backend Engineer",
+    "companyName": "Google",
+    "location": "Mountain View, CA (Remote)",
+    "salaryRange": "$130,000 - $160,000",
+    "description": "Join our infrastructure team to design, build, and maintain highly scalable Go/gRPC microservices. Experience with Kubernetes and AWS/GCP is highly desirable.",
+    "companyInfo": "Google specializes in internet-related services, cloud computing, and cutting-edge software infrastructure.",
+    "companyLogo": "https://logos.hunter.io/google.com"
+  },
+  {
+    "id": "job_003",
+    "title": "Product Designer",
+    "companyName": "Figma",
+    "location": "New York, NY",
+    "salaryRange": "$110,000 - $145,000",
+    "description": "Looking for a Product Designer to own the user experience of our design platform. You will conduct user research, create high-fidelity prototypes, and collaborate closely with product managers.",
+    "companyInfo": "Figma is a leading collaborative interface design tool built for modern product and engineering teams.",
+    "companyLogo": "https://logos.hunter.io/figma.com"
+  },
+  {
+    "id": "job_004",
+    "title": "Data Scientist",
+    "companyName": "Stripe",
+    "location": "Boston, MA (Hybrid)",
+    "salaryRange": "$150,000 - $190,000",
+    "description": "Apply machine learning and statistical modeling techniques to extract insights from massive structured and unstructured financial datasets. Strong Python, SQL, and PyTorch skills required.",
+    "companyInfo": "Stripe builds financial infrastructure and payment processing software for the internet economy.",
+    "companyLogo": "https://logos.hunter.io/stripe.com"
+  },
+  {
+    "id": "job_005",
+    "title": "Frontend Engineer (React)",
+    "companyName": "Vercel",
+    "location": "Chicago, IL",
+    "salaryRange": "$115,000 - $150,000",
+    "description": "Build responsive, accessible, and dynamic user interfaces using React, TypeScript, and Tailwind CSS. Collaborate with backend teams to integrate RESTful APIs.",
+    "companyInfo": "Vercel provides developer tools and cloud hosting infrastructure optimized for modern frontend frameworks.",
+    "companyLogo": "https://logos.hunter.io/vercel.com"
+  },
+  {
+    "id": "job_006",
+    "title": "DevOps Specialist",
+    "companyName": "HashiCorp",
+    "location": "Seattle, WA (Remote)",
+    "salaryRange": "$145,000 - $180,000",
+    "description": "Manage, automate, and scale our CI/CD pipelines. Implement Infrastructure as Code (IaC) using Terraform and ensure robust platform monitoring and alerting frameworks.",
+    "companyInfo": "HashiCorp provides cloud infrastructure automation software for provisioning, securing, and running applications.",
+    "companyLogo": "https://logos.hunter.io/hashicorp.com"
+  },
+  {
+    "id": "job_007",
+    "title": "Product Manager",
+    "companyName": "Salesforce",
+    "location": "San Jose, CA",
+    "salaryRange": "$135,000 - $170,000",
+    "description": "Drive the product lifecycle from conception to launch for our B2B analytics dashboard. Define product requirements, manage the roadmap, and align cross-functional teams.",
+    "companyInfo": "Salesforce is a global leader in customer relationship management (CRM) software and enterprise cloud applications.",
+    "companyLogo": "https://logos.hunter.io/salesforce.com"
+  },
+  {
+    "id": "job_008",
+    "title": "QA Automation Engineer",
+    "companyName": "Datadog",
+    "location": "Denver, CO (Hybrid)",
+    "salaryRange": "$95,000 - $125,000",
+    "description": "Develop and execute automated test scripts using Playwright and Appium. Identify, document, and track software defects to ensure bulletproof production releases.",
+    "companyInfo": "Datadog offers an monitoring and security platform providing cloud-scale telemetry and analytics data.",
+    "companyLogo": "https://logos.hunter.io/datadoghq.com"
+  },
+  {
+    "id": "job_009",
+    "title": "Mobile UI/UX Designer",
+    "companyName": "Airbnb",
+    "location": "San Francisco, CA (Hybrid)",
+    "salaryRange": "$105,000 - $135,000",
+    "description": "Work hand-in-hand with mobile engineers to build beautiful iOS and Android components. Focus heavily on micro-interactions, layout constraints, and user flows.",
+    "companyInfo": "Airbnb operates a global online marketplace for lodging, homestays, and vacation rentals.",
+    "companyLogo": "https://logos.hunter.io/airbnb.com"
+  },
+  {
+    "id": "job_010",
+    "title": "Engineering Manager",
+    "companyName": "Slack",
+    "location": "Austin, TX (Hybrid)",
+    "salaryRange": "$170,000 - $210,000",
+    "description": "Lead a high-performing team of 8 backend engineers. Responsible for technical delivery, sprint planning, engineering career growth, and architectural alignment.",
+    "companyInfo": "Slack is a developer of channel-based business communication and productivity software platforms.",
+    "companyLogo": "https://logos.hunter.io/slack.com"
+  },
+  {
+    "id": "job_011",
+    "title": "Android Developer",
+    "companyName": "Uber",
+    "location": "Atlanta, GA",
+    "salaryRange": "$120,000 - $155,000",
+    "description": "Develop native Android apps using Kotlin, Jetpack Compose, and Coroutines. Ensure high performance, responsiveness, and seamless API integrations.",
+    "companyInfo": "Uber builds mobility, ride-hailing, and autonomous transit software solutions for global transport networks.",
+    "companyLogo": "https://logos.hunter.io/uber.com"
+  },
+  {
+    "id": "job_012",
+    "title": "Security Analyst",
+    "companyName": "Cloudflare",
+    "location": "Washington, DC",
+    "salaryRange": "$110,000 - $140,000",
+    "description": "Monitor network traffic for malicious activity, perform vulnerability scans, and assist in incident response procedures to protect corporate data.",
+    "companyInfo": "Cloudflare delivers premier global network protection, web performance, and threat intelligence solutions.",
+    "companyLogo": "https://logos.hunter.io/cloudflare.com"
+  },
+  {
+    "id": "job_013",
+    "title": "Data Engineer",
+    "companyName": "Snowflake",
+    "location": "Los Angeles, CA (Remote)",
+    "salaryRange": "$130,000 - $165,000",
+    "description": "Build and optimize robust ETL pipelines using Apache Spark and Airflow. Manage data warehouses using Snowflake to support internal BI initiatives.",
+    "companyInfo": "Snowflake offers a cloud-based data storage and analytics service commonly referred to as data-as-a-service.",
+    "companyLogo": "https://logos.hunter.io/snowflake.com"
+  },
+  {
+    "id": "job_014",
+    "title": "Technical Writer",
+    "companyName": "GitHub",
+    "location": "San Jose, CA (Remote)",
+    "salaryRange": "$85,000 - $110,000",
+    "description": "Author comprehensive API documentation, developer guides, and help center articles to make our software easily integration-ready for our customers.",
+    "companyInfo": "GitHub provides developer platform services for code hosting, version control, and collaboration software.",
+    "companyLogo": "https://logos.hunter.io/github.com"
+  },
+  {
+    "id": "job_015",
+    "title": "Machine Learning Engineer",
+    "companyName": "OpenAI",
+    "location": "San Francisco, CA",
+    "salaryRange": "$160,000 - $210,000",
+    "description": "Train and deploy large language models (LLMs) and computer vision models into production. Optimize model inference for latency and cloud resource usage.",
+    "companyInfo": "OpenAI is an artificial intelligence research and deployment company pioneering workflow automation technologies.",
+    "companyLogo": "https://logos.hunter.io/openai.com"
+  },
+  {
+    "id": "job_016",
+    "title": "Full Stack Developer",
+    "companyName": "HubSpot",
+    "location": "Miami, FL (Hybrid)",
+    "salaryRange": "$125,000 - $155,000",
+    "description": "Develop end-to-end features using Node.js on the backend and React on the frontend. Participate in code reviews and architectural planning sessions.",
+    "companyInfo": "HubSpot develops comprehensive software products for inbound marketing, sales, and customer service applications.",
+    "companyLogo": "https://logos.hunter.io/hubspot.com"
+  },
+  {
+    "id": "job_017",
+    "title": "Scrum Master",
+    "companyName": "Atlassian",
+    "location": "Phoenix, AZ",
+    "salaryRange": "$100,000 - $130,000",
+    "description": "Facilitate sprint ceremonies, eliminate roadblocks for the development team, and champion Agile/Scrum best practices across the organization.",
+    "companyInfo": "Atlassian crafts software utilities such as Jira and Confluence geared towards improving group collaboration.",
+    "companyLogo": "https://logos.hunter.io/atlassian.com"
+  },
+  {
+    "id": "job_018",
+    "title": "Solutions Architect",
+    "companyName": "Amazon",
+    "location": "Dallas, TX (Remote)",
+    "salaryRange": "$165,000 - $200,000",
+    "description": "Partner with enterprise clients to design cloud architecture blueprints that align with their business goals, security posture, and budget frameworks.",
+    "companyInfo": "Amazon Web Services provides on-demand cloud computing platforms and APIs to individuals and businesses.",
+    "companyLogo": "https://logos.hunter.io/amazon.com"
+  },
+  {
+    "id": "job_019",
+    "title": "Customer Success Manager",
+    "companyName": "Zendesk",
+    "location": "San Jose, CA",
+    "salaryRange": "$80,000 - $105,000",
+    "description": "Manage post-sale relationships with high-value accounts, ensuring smooth onboarding, driving product adoption, and securing annual renewals.",
+    "companyInfo": "Zendesk provides SaaS customer service solutions including support ticketing and live tracking systems.",
+    "companyLogo": "https://logos.hunter.io/zendesk.com"
+  },
+  {
+    "id": "job_020",
+    "title": "HR Specialist",
+    "companyName": "Deel",
+    "location": "Chicago, IL (Hybrid)",
+    "salaryRange": "$75,000 - $95,000",
+    "description": "Oversee employee onboarding, benefits administration, and compliance training while assisting with internal talent acquisition pipelines.",
+    "companyInfo": "Deel offers comprehensive global compliance and payroll solutions to facilitate remote workforce scaling.",
+    "companyLogo": "https://logos.hunter.io/deel.com"
+  },
+  {
+    "id": "job_021",
+    "title": "Database Administrator",
+    "companyName": "MongoDB",
+    "location": "Los Angeles, CA",
+    "salaryRange": "$115,000 - $145,000",
+    "description": "Maintain, tune, and secure our enterprise database instances. Lead disaster recovery drills and performance optimization strategies.",
+    "companyInfo": "MongoDB produces a widely deployed source-available cross-platform document-oriented database program.",
+    "companyLogo": "https://logos.hunter.io/mongodb.com"
+  },
+  {
+    "id": "job_022",
+    "title": "Marketing Director",
+    "companyName": "Shopify",
+    "location": "New York, NY",
+    "salaryRange": "$140,000 - $185,000",
+    "description": "Develop and execute a cohesive multi-channel growth strategy spanning SEO, paid media, and brand storytelling to scale user acquisition.",
+    "companyInfo": "Shopify is a leading global e-commerce enterprise offering store platform customization assets.",
+    "companyLogo": "https://logos.hunter.io/shopify.com"
+  },
+  {
+    "id": "job_023",
+    "title": "Systems Administrator",
+    "companyName": "Cisco",
+    "location": "Minneapolis, MN",
+    "salaryRange": "$90,000 - $115,000",
+    "description": "Manage internal company network infrastructure, active directory, employee hardware provisioning, and on-premises server environments.",
+    "companyInfo": "Cisco Systems develops, manufactures, and sells high-tech networking hardware and telecommunications equipment.",
+    "companyLogo": "https://logos.hunter.io/cisco.com"
+  },
+  {
+    "id": "job_024",
+    "title": "Content Strategist",
+    "companyName": "Pinterest",
+    "location": "New York, NY (Remote)",
+    "salaryRange": "$85,000 - $110,000",
+    "description": "Plan, write, and structure product microcopy and external editorial content to elevate the overall user experience and brand voice.",
+    "companyInfo": "Pinterest runs an image sharing and social media service designed to enable discovery of information on the internet.",
+    "companyLogo": "https://logos.hunter.io/pinterest.com"
+  },
+  {
+    "id": "job_025",
+    "title": "Site Reliability Engineer (SRE)",
+    "companyName": "DigitalOcean",
+    "location": "Austin, TX (Remote)",
+    "salaryRange": "$150,000 - $190,000",
+    "description": "Bridge the gap between development and operations by optimizing system reliability, latency, and engineering infrastructure fault tolerance.",
+    "companyInfo": "DigitalOcean provides developer-friendly cloud infrastructure services designed for scale and web deployment simplicity.",
+    "companyLogo": "https://logos.hunter.io/digitalocean.com"
+  },
+  {
+    "id": "job_026",
+    "title": "Sales Development Representative",
+    "companyName": "ZoomInfo",
+    "location": "Denver, CO",
+    "salaryRange": "$60,000 - $80,000 + Commission",
+    "description": "Conduct outbound cold outreach and follow up with inbound leads to generate qualified pipeline opportunities for Account Executives.",
+    "companyInfo": "ZoomInfo delivers deep commercial software contact insights tailored for modern enterprise sales professionals.",
+    "companyLogo": "https://logos.hunter.io/zoominfo.com"
+  },
+  {
+    "id": "job_027",
+    "title": "Account Executive",
+    "companyName": "Gong",
+    "location": "San Jose, CA (Hybrid)",
+    "salaryRange": "$100,000 - $140,000 + Commission",
+    "description": "Own the full enterprise sales cycle, from running live software demonstrations to negotiating contracts and closing high-tier SaaS deals.",
+    "companyInfo": "Gong is a revenue intelligence platform utilizing conversational AI to decode sales call dynamics.",
+    "companyLogo": "https://logos.hunter.io/gong.io"
+  },
+  {
+    "id": "job_028",
+    "title": "Cybersecurity Engineer",
+    "companyName": "Okta",
+    "location": "Seattle, WA (Hybrid)",
+    "salaryRange": "$140,000 - $175,000",
+    "description": "Perform threat modeling, continuous penetration testing, and design secure application architecture to prevent security incidents.",
+    "companyInfo": "Okta delivers enterprise-grade identity and access management solutions across modern cloud platforms.",
+    "companyLogo": "https://logos.hunter.io/okta.com"
+  },
+  {
+    "id": "job_029",
+    "title": "Business Analyst",
+    "companyName": "Plaid",
+    "location": "Charlotte, NC",
+    "salaryRange": "$95,000 - $120,000",
+    "description": "Gather and document business requirements, translate them into technical specs, and analyze data to improve financial application flows.",
+    "companyInfo": "Plaid builds modern intermediary technology infrastructure APIs powering financial technology consumer software applications.",
+    "companyLogo": "https://logos.hunter.io/plaid.com"
+  },
+  {
+    "id": "job_030",
+    "title": "UI Engineer",
+    "companyName": "Canva",
+    "location": "Chicago, IL (Remote)",
+    "salaryRange": "$110,000 - $140,000",
+    "description": "Implement design tokens, interactive components, and micro-animations to create a cohesive and reusable design system across multiple apps.",
+    "companyInfo": "Canva is an online graphic design platform used to create social media graphics and corporate presentations.",
+    "companyLogo": "https://logos.hunter.io/canva.com"
+  },
+  {
+    "id": "job_031",
+    "title": "Data Analyst",
+    "companyName": "Tableau",
+    "location": "Boston, MA",
+    "salaryRange": "$85,000 - $110,000",
+    "description": "Build interactive business dashboards via Tableau, write advanced SQL transformations, and present product performance trends to executives.",
+    "companyInfo": "Tableau software focuses entirely on interactive visual business intelligence metrics.",
+    "companyLogo": "https://logos.hunter.io/tableau.com"
+  },
+  {
+    "id": "job_032",
+    "title": "Director of Product",
+    "companyName": "Netflix",
+    "location": "Los Gatos, CA",
+    "salaryRange": "$190,000 - $240,000",
+    "description": "Lead and grow a product management org of 15+ individuals. Establish product visions and long-term business strategy metrics.",
+    "companyInfo": "Netflix is a global digital subscription streaming entertainment service operating across major smart device endpoints.",
+    "companyLogo": "https://logos.hunter.io/netflix.com"
+  },
+  {
+    "id": "job_033",
+    "title": "Technical Support Engineer",
+    "companyName": "Twilio",
+    "location": "Salt Lake City, UT",
+    "salaryRange": "$70,000 - $90,000",
+    "description": "Provide Tier 3 technical support to cloud enterprise accounts, troubleshooting complex API integrations and infrastructure anomalies.",
+    "companyInfo": "Twilio provides programmable communication APIs allowing developers to integrate SMS, voice, and verification flows.",
+    "companyLogo": "https://logos.hunter.io/twilio.com"
+  },
+  {
+    "id": "job_034",
+    "title": "Financial Controller",
+    "companyName": "Coinbase",
+    "location": "Charlotte, NC (Hybrid)",
+    "salaryRange": "$130,000 - $165,000",
+    "description": "Oversee financial reporting, internal accounting audits, corporate taxes, and guide budget forecasting alongside executive leadership.",
+    "companyInfo": "Coinbase operates a global digital currency wallet and exchange trading platform infrastructure.",
+    "companyLogo": "https://logos.hunter.io/coinbase.com"
+  },
+  {
+    "id": "job_035",
+    "title": "Motion Designer",
+    "companyName": "Adobe",
+    "location": "New York, NY (Hybrid)",
+    "salaryRange": "$95,000 - $125,000",
+    "description": "Create stunning vector animations, explanatory product videos, and rich interface micro-interactions using After Effects and Lottie code libraries.",
+    "companyInfo": "Adobe provides creative, design, and digital publication software suites utilized globally.",
+    "companyLogo": "https://logos.hunter.io/adobe.com"
+  },
+  {
+    "id": "job_036",
+    "title": "Python Backend Developer",
+    "companyName": "Notion",
+    "location": "San Francisco, CA (Remote)",
+    "salaryRange": "$135,000 - $170,000",
+    "description": "Architect internal API layers using FastAPI and Django to serve complex machine learning models efficiently and at low latency bounds.",
+    "companyInfo": "Notion provides an all-in-one productivity workspace mapping notes, wikis, and project databases together.",
+    "companyLogo": "https://logos.hunter.io/notion.so"
+  },
+  {
+    "id": "job_037",
+    "title": "SEO Specialist",
+    "companyName": "Asana",
+    "location": "Los Angeles, CA",
+    "salaryRange": "$75,000 - $100,000",
+    "description": "Optimize organic search rankings through keyword analysis, technical audits, content strategies, and comprehensive backlink campaigns.",
+    "companyInfo": "Asana produces mobile and web work management software designed to help teams track cross-functional tasks.",
+    "companyLogo": "https://logos.hunter.io/asana.com"
+  },
+  {
+    "id": "job_038",
+    "title": "Cloud Engineer",
+    "companyName": "Microsoft",
+    "location": "Redmond, WA (Hybrid)",
+    "salaryRange": "$125,000 - $155,000",
+    "description": "Migration expert tasked with transferring core legacy workflows into hybrid Azure cloud secure multi-region environments.",
+    "companyInfo": "Microsoft develops, licenses, and supports a massive portfolio of hardware, consumer devices, and enterprise cloud software ecosystems.",
+    "companyLogo": "https://logos.hunter.io/microsoft.com"
+  },
+  {
+    "id": "job_039",
+    "title": "Graphic Designer",
+    "companyName": "Framer",
+    "location": "Portland, OR",
+    "salaryRange": "$65,000 - $85,000",
+    "description": "Produce visually compelling marketing collateral, brand guidelines, pitch decks, and digital ads across multiple social media networks.",
+    "companyInfo": "Framer is an advanced web design and rapid prototyping platform optimizing layout layouts straight to deployment code.",
+    "companyLogo": "https://logos.hunter.io/framer.com"
+  },
+  {
+    "id": "job_040",
+    "title": "Full Stack Engineer (Ruby on Rails)",
+    "companyName": "Linear",
+    "location": "Austin, TX (Remote)",
+    "salaryRange": "$120,000 - $150,000",
+    "description": "Maintain and enhance our transactional platform. Requires deep software architecture expertise, query tuning, and microservice layout skills.",
+    "companyInfo": "Linear crafts highly efficient, streamlined issue tracking and product project software tools for engineering teams.",
+    "companyLogo": "https://logos.hunter.io/linear.app"
+  },
+  {
+    "id": "job_041",
+    "title": "Legal Counsel",
+    "companyName": "Zoom",
+    "location": "San Jose, CA (Hybrid)",
+    "salaryRange": "$160,000 - $200,000",
+    "description": "Review enterprise software licenses, protect intellectual property assets, navigate GDPR privacy rules, and direct corporate governance.",
+    "companyInfo": "Zoom Video Communications offers video telephony and online cloud chat software services globally.",
+    "companyLogo": "https://logos.hunter.io/zoom.us"
+  },
+  {
+    "id": "job_042",
+    "title": "Mobile QA Engineer",
+    "companyName": "Spotify",
+    "location": "New York, NY",
+    "salaryRange": "$90,000 - $115,000",
+    "description": "Perform rigorous manual and automated test strategies on iOS and Android test suites across multiple viewport physical devices and simulators.",
+    "companyInfo": "Spotify is a major digital audio streaming service platform connecting millions of listeners globally.",
+    "companyLogo": "https://logos.hunter.io/spotify.com"
+  },
+  {
+    "id": "job_043",
+    "title": "Network Security Engineer",
+    "companyName": "CrowdStrike",
+    "location": "Austin, TX (Hybrid)",
+    "salaryRange": "$130,000 - $165,000",
+    "description": "Configure advanced perimeter firewalls, setup secure corporate VPN tunnels, and audit corporate routing protocols to minimize network vulnerabilities.",
+    "companyInfo": "CrowdStrike provides cloud-delivered endpoint protection and next-generation cybersecurity threat intelligence.",
+    "companyLogo": "https://logos.hunter.io/crowdstrike.com"
+  },
+  {
+    "id": "job_044",
+    "title": "Growth Product Manager",
+    "companyName": "Intercom",
+    "location": "Chicago, IL",
+    "salaryRange": "$125,000 - $160,000",
+    "description": "Own user acquisition and optimization of user onboarding activation metrics. Plan continuous software UI A/B testing variations.",
+    "companyInfo": "Intercom delivers custom messaging and conversational chatbot systems built exclusively to accelerate business customer support.",
+    "companyLogo": "https://logos.hunter.io/intercom.com"
+  },
+  {
+    "id": "job_045",
+    "title": "VP of Engineering",
+    "companyName": "Supabase",
+    "location": "Austin, TX",
+    "salaryRange": "$220,000 - $280,000",
+    "description": "Provide ultimate executive technical leadership to our entire engineering organization. Steer product architecture timelines and technical hiring initiatives.",
+    "companyInfo": "Supabase provides developers with open-source alternatives to traditional backend database structures.",
+    "companyLogo": "https://logos.hunter.io/supabase.com"
+  },
+  {
+    "id": "job_046",
+    "title": "Office Administrator",
+    "companyName": "Loom",
+    "location": "San Francisco, CA",
+    "salaryRange": "$50,000 - $65,000",
+    "description": "Manage day-to-day corporate facility workflows, vendor coordination, inventory of office hardware resources, and executive event scheduling.",
+    "companyInfo": "Loom is an asynchronous video messaging software tool used extensively by remote operating environments.",
+    "companyLogo": "https://logos.hunter.io/loom.com"
+  },
+  {
+    "id": "job_047",
+    "title": "Deep Learning Researcher",
+    "companyName": "Hugging Face",
+    "location": "New York, NY",
+    "salaryRange": "$180,000 - $230,000",
+    "description": "Publish original research on multi-modal generative models. Develop advanced algorithmic proofs to drastically reduce neural network attention mechanism complexity.",
+    "companyInfo": "Hugging Face constructs computational tools to build applications powered by machine learning frameworks.",
+    "companyLogo": "https://logos.hunter.io/huggingface.co"
+  },
+  {
+    "id": "job_048",
+    "title": "Sales Operations Analyst",
+    "companyName": "Retool",
+    "location": "San Francisco, CA (Remote)",
+    "salaryRange": "$85,000 - $105,000",
+    "description": "Optimize our enterprise ecosystem data workflows. Build complex territory commission calculations and revenue generation dashboards.",
+    "companyInfo": "Retool develops software building platforms allowing internal operations teams to spin up dashboards instantly.",
+    "companyLogo": "https://logos.hunter.io/retool.com"
+  },
+  {
+    "id": "job_049",
+    "title": "UX Researcher",
+    "companyName": "Typeform",
+    "location": "New York, NY",
+    "salaryRange": "$100,000 - $130,000",
+    "description": "Conduct deep-dive user interviews, direct remote usability testing sessions, and parse behavior analytics data to unlock user pain points.",
+    "companyInfo": "Typeform creates dynamic, interactive conversational online forms and survey interfaces.",
+    "companyLogo": "https://logos.hunter.io/typeform.com"
+  },
+  {
+    "id": "job_050",
+    "title": "Lead Flutter Engineer",
+    "companyName": "Postman",
+    "location": "San Francisco, CA (Hybrid)",
+    "salaryRange": "$150,000 - $185,000",
+    "description": "Architect a multi-platform application strategy using Google Flutter. Maintain native method channel wrappers across iOS and Android codebase boundaries.",
+    "companyInfo": "Postman provides a unified cloud software development platform built specifically to design, build, and test APIs.",
+    "companyLogo": "https://logos.hunter.io/postman.com"
+  }
+]
+
+
